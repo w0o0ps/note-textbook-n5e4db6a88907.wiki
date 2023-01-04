@@ -29,7 +29,7 @@ WordPressの管理画面にログインするには、http://localhost/wp-login.
 テーマの開発ではほぼ利用しませんが、データベースにデータを保存するようなプラグインを開発するときや、ちょっとデータベースの中身を見てみたいな、という時に便利なツールとして、`phpmyadmin`もレシピの中に入れておきました。
 
 http://localhost:9000 でアクセスできます。
-![docker-wordpress-8](https://github.com/kwsk-pro/textbook/wiki/images/docker-wordpress-8.png)
+![docker-wordpress-8](https://github.com/w0o0ps/note-textbook-n5e4db6a88907/wiki/images/docker-wordpress-8.png)
 
 
 ## ■ Dockerコンテナの一時停止と再開

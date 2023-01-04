@@ -1,6 +1,6 @@
 ## DockerコンテナでつくるWordPress開発環境
 
-![docker-wordpress-0](https://github.com/kwsk-pro/textbook/wiki/images/docker-wordpress-0.jpg)
+![docker-wordpress-0](https://github.com/w0o0ps/note-textbook-n5e4db6a88907/wiki/images/docker-wordpress-0.jpg)
 
 これは、[Dockerコンテナで動くWordPressローカル開発環境のレシピ](https://note.com/w0o0ps/n/n5e4db6a88907)をお買い上げいただいた方のためのマニュアルです。
 

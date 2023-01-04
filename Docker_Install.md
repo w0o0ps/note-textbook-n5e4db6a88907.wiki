@@ -36,4 +36,4 @@ docker-compose version 1.25.4, build unknown
 開発環境やこれから開発するアプリのソースコードを配置する親ディレクトリへのPATHを追加して、'Apply & Restart'を実行してください。
 
 例) MacOSで`kwsk-pro`ユーザーのホームディレクトリ配下のすべてを共有
-![docker-sharedfolder-setting](https://github.com/kwsk-pro/textbook/wiki/images/docker-sharedfolder-setting.png)
+![docker-sharedfolder-setting](https://github.com/w0o0ps/note-textbook-n5e4db6a88907/wiki/images/docker-sharedfolder-setting.png)

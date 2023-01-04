@@ -1,1 +1,1 @@
-このページは、[kwsk.pro](https://kwsk.pro/lesson)が提供するハンズオンマニュアルです。
+このページは、[w0o0ps](https://w0o0ps.com)が提供するハンズオンマニュアルです。
